@@ -17,7 +17,7 @@ To get a local copy up and running follow these simple example steps.
 
 1. Clone the repo
    ```sh
-   git clone https://example.com/your_project.git
+   git clone https://malak963/MyPortofolio.git
    ```
 2. Install NPM packages
    ```sh
